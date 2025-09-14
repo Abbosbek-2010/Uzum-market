@@ -1,0 +1,78 @@
+*{
+    margin: 0px;
+    padding: 0px;
+}
+#src{
+    width: 250px;
+    margin-left: -80px;
+}
+.div{
+    margin-top: 50px;
+    margin-left: 200px;
+    display: flex;
+    gap: 20px;
+}
+.katal{
+    width: 120px;
+    height: 40px;
+    border-radius: 5px;
+    border: none;
+    background-color: #A0ACE4;
+    color: blueviolet;
+    font-size: 20px;
+    font-weight: 400;
+}
+#in{
+    width: 550px;
+    height: 40px;
+    border-radius: 5px;
+    border: 1px solid black;
+}
+.div button{
+    width: 120px;
+    height: 40px;
+    border-radius: 5px;
+}
+.but{
+    border: none;
+    background-color: white;
+}
+.but:hover{
+    background-color: gainsboro;
+   
+}
+.link_nav{
+    display: flex;
+    justify-content: space-evenly;
+    margin-top: 20px;
+    list-style: none;
+}
+.link_nav a{
+    text-decoration: none;
+    color: gray;
+    font-size: 18px;
+    margin-left: -20px;
+}
+.btn-group{
+    margin-top: -5px;
+}
+.hr{
+    width: 90%;
+    margin-left: 80px;
+}
+.sect img{
+    width: 150px;
+    margin: 50px 680px;
+}
+.text{
+    text-align: center;
+}
+.sect button{
+    width: 150px;
+    height: 35px;
+    background-color: blueviolet;
+    border: none;
+    border-radius: 5px;
+    font-size: 18px;
+    color: white;
+}
